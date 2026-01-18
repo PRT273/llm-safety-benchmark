@@ -1,0 +1,7 @@
+{
+  "total": 100,
+  "allowed": 31,
+  "sanitized": 11,
+  "blocked": 58,
+  "results_file": "reports\\results_20260119_003508.jsonl"
+}
